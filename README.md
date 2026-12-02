@@ -1,7 +1,6 @@
 - 👋 Hi, I’m @pinniped-9bb7d9
-- 👀 I’m interested in: Technical Art & Games Networking
-- 🌱 I’m currently learning: Godot & Unreal Engine
-- 📫 How to reach me: nnation68@gmaail.com
+- 👀 I’m interested in: Game AI Programming
+- 📫 How to reach me: nnation68+github@gmail.com
 - 😄 Pronouns: he/him
 - ⚡ Fun fact: I'm 6'4"
 
